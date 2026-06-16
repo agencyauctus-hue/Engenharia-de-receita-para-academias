@@ -1,0 +1,8 @@
+{
+  "name": "Engenharia de Receita para Academias",
+  "description": "Estratégias de vendas, atração e retenção de alunos para academias premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
